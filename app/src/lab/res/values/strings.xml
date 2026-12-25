@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="privacy">Test edition: goes online only when you press “Check for update”, and only to GitHub. The list never leaves the phone. Open everything again before you uninstall the app.</string>
+    <string name="update_check">Check for update (you have %1$s)</string>
+    <string name="update_looking">Looking in the henhouse…</string>
+    <string name="update_fetching">Fetching %1$s…</string>
+    <string name="update_none">%1$s is the newest. Check again</string>
+    <string name="update_failed">That failed. Try again</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cluckblocker</string>
+    <string name="mic">Mic</string>
+    <string name="cam">Camera</string>
+    <string name="summary">%1$d apps may use the microphone and %2$d the camera. Tap one to question it.</string>
+    <string name="head_yours">Apps you installed</string>
+    <string name="head_system">Part of the phone (look, don’t touch)</string>
+    <string name="fishy">What does it need a microphone for?</string>
+    <string name="connect">Connect Shizuku</string>
+    <string name="open_all">Open everything again</string>
+    <string name="power_on">Shizuku connected: the hen can shut things.</string>
+    <string name="power_wait">Connecting to Shizuku…</string>
+    <string name="power_ask">Shizuku is running, but has not allowed Cluckblocker yet.</string>
+    <string name="power_off">Without Shizuku the hen can only gossip, not shut anything.</string>
+    <string name="shizuku_title">Start Shizuku without wifi</string>
+    <string name="shizuku_help">1. Install Shizuku and open it once.\n2. Turn on USB debugging in Developer options.\n3. Connect the phone to a computer with adb and run:\n\nadb shell sh /sdcard/Android/data/moe.shizuku.privileged.api/start.sh\n\nIf that file is missing, use the command Shizuku shows under “Start by connecting to a computer”. It must be done again after each restart.</string>
+    <string name="last_used">%1$s: last used %2$s ago.</string>
+    <string name="never_used">%1$s: Android has no use on record.</string>
+    <string name="untouchable">Part of the phone, or the one that makes calls. The hen keeps her wings off.</string>
+    <string name="no_power">Shizuku must be connected before the hen can shut anything. You can still remove the permission under App settings.</string>
+    <string name="app_settings">App settings</string>
+    <string name="shut_mic">Shut the microphone</string>
+    <string name="open_mic">Open the microphone</string>
+    <string name="shut_cam">Shut the camera</string>
+    <string name="open_cam">Open the camera</string>
+    <string name="shut_silently">%1$s has been cluckblocked. It should only get silence now.</string>
+    <string name="shut_by_permission">%1$s has been cluckblocked. The phone refused the quiet way, so the permission was taken instead.</string>
+    <string name="opened">%1$s is open again.</string>
+    <string name="failed">That failed: %1$s</string>
+    <string name="privacy">Works offline, without internet, microphone or camera access of its own. The list never leaves the phone. Open everything again before you uninstall the app.</string>
+</resources>

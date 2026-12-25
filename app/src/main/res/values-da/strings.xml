@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cluckblocker</string>
+    <string name="mic">Mikrofon</string>
+    <string name="cam">Kamera</string>
+    <string name="summary">%1$d apps må bruge mikrofonen og %2$d kameraet. Tryk på en for at afhøre den.</string>
+    <string name="head_yours">Apps, du har installeret</string>
+    <string name="head_system">En del af telefonen (kun kigge)</string>
+    <string name="fishy">Hvad skal DEN med en mikrofon?</string>
+    <string name="connect">Forbind Shizuku</string>
+    <string name="open_all">Åbn for det hele igen</string>
+    <string name="power_on">Shizuku er forbundet: hønen kan lukke for folk.</string>
+    <string name="power_wait">Forbinder til Shizuku…</string>
+    <string name="power_ask">Shizuku kører, men har ikke givet Cluckblocker lov endnu.</string>
+    <string name="power_off">Uden Shizuku kan hønen kun sladre, ikke lukke for noget.</string>
+    <string name="shizuku_title">Start Shizuku uden wifi</string>
+    <string name="shizuku_help">1. Installér Shizuku, og åbn den én gang.\n2. Slå USB-fejlfinding til under Udviklerindstillinger.\n3. Sæt telefonen til en computer med adb, og kør:\n\nadb shell sh /sdcard/Android/data/moe.shizuku.privileged.api/start.sh\n\nFindes filen ikke, så brug den kommando, Shizuku selv viser under start via computer. Det skal gøres igen efter hver genstart.</string>
+    <string name="last_used">%1$s: sidst brugt for %2$s siden.</string>
+    <string name="never_used">%1$s: Android har ikke noteret nogen brug.</string>
+    <string name="untouchable">En del af telefonen eller den, du ringer med. Den holder hønen vingerne fra.</string>
+    <string name="no_power">Shizuku skal være forbundet, før hønen kan lukke for noget. Du kan stadig fjerne tilladelsen under Appindstillinger.</string>
+    <string name="app_settings">Appindstillinger</string>
+    <string name="shut_mic">Luk for mikrofonen</string>
+    <string name="open_mic">Åbn for mikrofonen</string>
+    <string name="shut_cam">Luk for kameraet</string>
+    <string name="open_cam">Åbn for kameraet</string>
+    <string name="shut_silently">%1$s er blevet cluckblocked. Nu burde den kun få stilhed.</string>
+    <string name="shut_by_permission">%1$s er blevet cluckblocked. Telefonen nægtede den stille metode, så tilladelsen blev taget i stedet.</string>
+    <string name="opened">Der er åbent for %1$s igen.</string>
+    <string name="failed">Det gik galt: %1$s</string>
+    <string name="privacy">Virker offline og har hverken adgang til internet, mikrofon eller kamera selv. Listen forlader aldrig telefonen. Åbn for det hele igen, før du afinstallerer appen.</string>
+</resources>
